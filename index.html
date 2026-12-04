@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#287a4b">
+  <title>ECO LEARNING — Petualangan Menjaga Ekosistem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <span class="deco deco--leaf1">🍃</span>
+    <span class="deco deco--leaf2">🍃</span>
+    <span class="deco deco--cloud1">☁️</span>
+    <span class="deco deco--cloud2">☁️</span>
+    <span class="deco deco--star1">✨</span>
+    <span class="deco deco--star2">⭐</span>
+    <span class="deco deco--dot1"></span>
+    <span class="deco deco--dot2"></span>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Eco Learning beranda"><span class="brand-icon"><svg viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="23" r="14" fill="#3fb0e6"/>
+      <path d="M11 18 q7 -5 12 2 q-5 7 -12 4 Z" fill="#4bbf63"/>
+      <path d="M20 9 L20 3" stroke="#3f9b46" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M20 6 q-7 -1 -8 -8 q7 1 8 7" fill="#4aa851"/>
+      <path d="M20 5 q7 -1 8 -8 q-7 1 -8 7" fill="#5bb85f"/>
+      <circle cx="16" cy="22" r="2" fill="#24382d"/>
+      <circle cx="24" cy="22" r="2" fill="#24382d"/>
+      <path d="M16 27 q4 4 8 0" fill="none" stroke="#24382d" stroke-width="1.6" stroke-linecap="round"/>
+    </svg></span><span>ECO<span class="brand-light">LEARNING</span></span></a>
+    <div class="topbar-end">
+      <div class="hud" title="Poin & level petualanganmu">
+        <span class="hud-medal">⭐</span>
+        <div class="hud-meter">
+          <span class="hud-level" id="hudLevel">Level 1</span>
+          <span class="hud-track"><span class="hud-fill" id="hudFill"></span></span>
+        </div>
+        <span class="hud-xp"><b id="hudXp">0</b> XP</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+      <nav id="mainNav">
+        <button class="nav-link active" data-page="home"><span>🏡</span>Beranda</button>
+        <button class="nav-link" data-page="learn"><span>🌿</span>Belajar</button>
+        <button class="nav-link" data-page="simulation"><span>🦋</span>Simulasi</button>
+        <button class="nav-link" data-page="mission"><span>♻️</span>Misi</button>
+        <button class="nav-link" data-page="disaster"><span>🌧️</span>Bencana</button>
+        <button class="nav-link" data-page="quiz"><span>🏆</span>Kuis</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1>Yuk, jadi <span>Penjaga Bumi!</span></h1>
+          <p>Jelajahi ekosistem, kenali hubungan makhluk hidup, dan temukan cara sederhana menjaga lingkungan kita.</p>
+          <button class="btn btn-primary" data-go="learn">Mulai Petualangan <span>→</span></button>
+          <div class="hero-note">⭐ Belajar sambil menjelajah dan bermain!</div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi alam dan maskot Bumi">
+          <svg class="hero-scene" viewBox="0 0 520 340" role="img" aria-label="Pemandangan alam dengan maskot Bumi">
+            <defs>
+              <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#bfe9ff"/><stop offset="1" stop-color="#eafbd6"/>
+              </linearGradient>
+              <linearGradient id="heroPond" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#a7e6f5"/><stop offset="1" stop-color="#4fb6dd"/>
+              </linearGradient>
+              <radialGradient id="heroEarth" cx="0.35" cy="0.3" r="0.9">
+                <stop offset="0" stop-color="#6fd0ff"/><stop offset="1" stop-color="#2f9fe0"/>
+              </radialGradient>
+            </defs>
+            <rect x="0" y="0" width="520" height="340" fill="url(#heroSky)"/>
+            <g class="hero-sun">
+              <g class="hero-sun-rays" stroke="#ffcf3f" stroke-width="6" stroke-linecap="round">
+                <line x1="430" y1="20" x2="430" y2="36"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(45 430 80)"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(90 430 80)"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(135 430 80)"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(180 430 80)"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(225 430 80)"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(270 430 80)"/>
+                <line x1="430" y1="20" x2="430" y2="36" transform="rotate(315 430 80)"/>
+              </g>
+              <circle cx="430" cy="80" r="38" fill="#ffcf3f"/>
+              <circle cx="430" cy="80" r="28" fill="#ffe58a"/>
+            </g>
+            <g class="hero-cloud hero-cloud--1" fill="#ffffff">
+              <ellipse cx="110" cy="70" rx="46" ry="20"/><circle cx="86" cy="64" r="20"/><circle cx="134" cy="62" r="24"/>
+            </g>
+            <g class="hero-cloud hero-cloud--2" fill="#ffffff" opacity=".9">
+              <ellipse cx="300" cy="52" rx="34" ry="15"/><circle cx="286" cy="48" r="15"/><circle cx="318" cy="46" r="18"/>
+            </g>
+            <path d="M0 250 Q130 180 260 235 T520 210 L520 340 L0 340 Z" fill="#a9e08a"/>
+            <path d="M0 275 Q140 225 280 265 T520 250 L520 340 L0 340 Z" fill="#79c96a"/>
+            <rect x="0" y="292" width="520" height="48" fill="#7ccb66"/>
+            <g class="hero-pond">
+              <ellipse cx="90" cy="322" rx="70" ry="20" fill="url(#heroPond)"/>
+              <path class="hero-ripple" d="M40 320 q25 -7 50 0 t50 0" fill="none" stroke="#d8f6ff" stroke-width="3" opacity=".7"/>
+            </g>
+            <g transform="translate(70 302)"><g class="hero-tree">
+              <rect x="-6" y="-46" width="12" height="48" rx="4" fill="#8a5a3c"/>
+              <g class="hero-leaf" fill="#3f9b46"><circle cx="0" cy="-60" r="30"/><circle cx="-22" cy="-42" r="20"/><circle cx="22" cy="-42" r="20"/></g>
+            </g></g>
+            <g transform="translate(468 306)"><g class="hero-tree hero-tree--2">
+              <rect x="-5" y="-40" width="10" height="42" rx="4" fill="#8a5a3c"/>
+              <g class="hero-leaf" fill="#43a44a"><circle cx="0" cy="-52" r="26"/><circle cx="-18" cy="-36" r="17"/><circle cx="18" cy="-36" r="17"/></g>
+            </g></g>
+            <g transform="translate(260 248)"><g class="mascot">
+              <g class="mascot-arm mascot-arm--l"><rect x="-86" y="-30" width="34" height="13" rx="6.5" fill="#4fb06a"/></g>
+              <g class="mascot-arm mascot-arm--r"><rect x="52" y="-34" width="34" height="13" rx="6.5" fill="#4fb06a"/></g>
+              <g class="mascot-sprout">
+                <path d="M0 -70 L0 -92" stroke="#3f9b46" stroke-width="5" stroke-linecap="round"/>
+                <path d="M0 -86 q-18 -4 -20 -20 q18 2 20 16" fill="#4aa851"/>
+                <path d="M0 -90 q18 -4 20 -20 q-18 2 -20 16" fill="#5bb85f"/>
+              </g>
+              <circle cx="0" cy="-10" r="70" fill="url(#heroEarth)"/>
+              <g fill="#4bbf63" opacity=".95">
+                <path d="M-40 -50 q20 -10 34 6 q-6 18 -26 16 q-14 -8 -8 -22 Z"/>
+                <path d="M10 10 q26 -8 34 10 q-10 20 -30 12 q-12 -10 -4 -22 Z"/>
+                <path d="M-30 20 q14 -6 22 6 q-4 14 -18 10 q-10 -8 -4 -16 Z"/>
+              </g>
+              <g class="mascot-face">
+                <g class="mascot-eyes">
+                  <ellipse cx="-22" cy="-22" rx="9" ry="11" fill="#fff"/>
+                  <ellipse cx="22" cy="-22" rx="9" ry="11" fill="#fff"/>
+                  <circle cx="-20" cy="-20" r="4.5" fill="#24382d"/>
+                  <circle cx="24" cy="-20" r="4.5" fill="#24382d"/>
+                  <circle cx="-18" cy="-22" r="1.5" fill="#fff"/>
+                  <circle cx="26" cy="-22" r="1.5" fill="#fff"/>
+                </g>
+                <circle cx="-38" cy="-2" r="8" fill="#ffb3c1" opacity=".8"/>
+                <circle cx="38" cy="-2" r="8" fill="#ffb3c1" opacity=".8"/>
+                <path class="mascot-smile" d="M-14 6 q14 14 28 0" fill="none" stroke="#24382d" stroke-width="4" stroke-linecap="round"/>
+              </g>
+              <ellipse cx="-24" cy="58" rx="16" ry="9" fill="#3f9b46"/>
+              <ellipse cx="24" cy="58" rx="16" ry="9" fill="#3f9b46"/>
+            </g></g>
+          </svg>
+          <span class="hero-sticker hero-sticker--1">Ayo Belajar!</span>
+          <span class="hero-sticker hero-sticker--2">Belajar Seru!</span>
+        </div>
+      </div>
+      <div class="section-heading">
+        <div><span class="eyebrow">PETUALANGANMU</span><h2>Pilih kegiatan belajar</h2></div>
+        <span class="progress-pill">🏅 <span id="homeScore">0</span> poin</span>
+      </div>
+      <div class="feature-grid">
+        <button class="feature-card" data-go="learn"><span class="feature-emoji green-bg">🌿</span><b>Kenali Ekosistem</b><small>Kenali biotik dan abiotik</small><span class="card-arrow">Mulai →</span></button>
+        <button class="feature-card" data-go="simulation"><span class="feature-emoji blue-bg">🦋</span><b>Simulasi Ekosistem</b><small>Lihat hubungan dalam alam</small><span class="card-arrow">Coba →</span></button>
+        <button class="feature-card" data-go="mission"><span class="feature-emoji yellow-bg">♻️</span><b>Misi Lingkungan</b><small>Pilih tindakan yang tepat</small><span class="card-arrow">Main →</span></button>
+        <button class="feature-card" data-go="disaster"><span class="feature-emoji coral-bg">🌧️</span><b>Kenali Bencana</b><small>Belajar banjir dan longsor</small><span class="card-arrow">Pelajari →</span></button>
+      </div>
+      <div class="section-heading badge-heading">
+        <div><span class="eyebrow">KOLEKSI</span><h2>Lencana Petualangan</h2></div>
+        <span class="progress-pill" id="badgeCountPill">0 / 4</span>
+      </div>
+      <div class="badge-shelf" id="badgeShelf"></div>
+      <div class="bottom-callout"><span>💡</span><p><b>Ingat!</b> Alam adalah rumah bagi banyak makhluk hidup. Menjaganya adalah tanggung jawab kita bersama.</p></div>
+    </section>
+
+    <section class="page" id="learn">
+      <div class="page-heading"><h1>Kenali Ekosistem 🌳</h1><p>Ekosistem adalah hubungan antara makhluk hidup dan lingkungan tempat tinggalnya.</p></div>
+      <div class="lesson-layout">
+        <div class="lesson-main panel">
+          <h2>Apa saja bagian ekosistem?</h2>
+          <p>Dalam ekosistem, ada dua kelompok komponen. Tekan kartu di bawah untuk mengenalnya!</p>
+          <div class="component-grid">
+            <button class="component-card" data-info="biotic"><svg class="lesson-icon lesson-bee" viewBox="0 0 48 48" aria-hidden="true">
+              <g class="bee-wings" fill="#eaf6ff" stroke="#bfe0ef" stroke-width="1.5">
+                <ellipse class="bee-wing bee-wing--l" cx="17" cy="15" rx="9" ry="6"/>
+                <ellipse class="bee-wing bee-wing--r" cx="31" cy="15" rx="9" ry="6"/>
+              </g>
+              <g class="bee-body">
+                <ellipse cx="24" cy="28" rx="13" ry="10" fill="#ffce4a"/>
+                <path d="M15 24 q9 8 18 0" fill="none" stroke="#3a2a1f" stroke-width="3" stroke-linecap="round"/>
+                <path d="M13 30 q11 7 22 0" fill="none" stroke="#3a2a1f" stroke-width="3" stroke-linecap="round"/>
+                <path d="M17 35 q7 4 14 0" fill="none" stroke="#3a2a1f" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="20" cy="19" r="2.4" fill="#3a2a1f"/>
+                <circle cx="28" cy="19" r="2.4" fill="#3a2a1f"/>
+              </g>
+            </svg><b>Biotik</b><small>Makhluk hidup</small></button>
+            <button class="component-card" data-info="abiotic"><svg class="lesson-icon lesson-sun" viewBox="0 0 48 48" aria-hidden="true">
+              <g class="sun-rays" stroke="#ffc93c" stroke-width="3.5" stroke-linecap="round">
+                <line x1="24" y1="3" x2="24" y2="9"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(45 24 24)"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(90 24 24)"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(135 24 24)"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(180 24 24)"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(225 24 24)"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(270 24 24)"/>
+                <line x1="24" y1="3" x2="24" y2="9" transform="rotate(315 24 24)"/>
+              </g>
+              <circle cx="24" cy="24" r="9" fill="#ffd75e"/>
+              <circle cx="24" cy="24" r="6" fill="#ffe89a"/>
+            </svg><b>Abiotik</b><small>Benda tak hidup</small></button>
+          </div>
+          <div class="info-box" id="componentInfo" aria-live="polite"><b>👆 Pilih salah satu kartu!</b><p>Penjelasan akan muncul di sini.</p></div>
+          <h3>Contoh ekosistem</h3>
+          <div class="example-strip">
+            <span class="example-chip"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="10.5" y="16" width="3" height="6" rx="1" fill="#8a5a3c"/><path d="M12 2 L18 12 L6 12 Z" fill="#3f9b46"/><path d="M12 7 L19 17 L5 17 Z" fill="#4aa851"/></svg>Hutan</span>
+            <span class="example-chip"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#4aa7c9" stroke-width="2" stroke-linecap="round"><path d="M3 8 q4 -3 8 0 t8 0"/><path d="M3 13 q4 -3 8 0 t8 0"/><path d="M3 18 q4 -3 8 0 t8 0"/></svg>Sungai</span>
+            <span class="example-chip"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22 V6" stroke="#8a5a3c" stroke-width="2" stroke-linecap="round"/><g fill="#e0b64a"><ellipse cx="12" cy="6" rx="2" ry="3"/><ellipse cx="8" cy="10" rx="2" ry="3" transform="rotate(-30 8 10)"/><ellipse cx="16" cy="10" rx="2" ry="3" transform="rotate(30 16 10)"/><ellipse cx="8" cy="15" rx="2" ry="3" transform="rotate(-30 8 15)"/><ellipse cx="16" cy="15" rx="2" ry="3" transform="rotate(30 16 15)"/></g></svg>Sawah</span>
+            <span class="example-chip"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#3f9bd1" stroke-width="2" stroke-linecap="round"><path d="M2 15 q3 -4 6 0 t6 0 t6 0"/><path d="M2 19 q3 -4 6 0 t6 0 t6 0"/></svg>Laut</span>
+          </div>
+        </div>
+        <aside class="side-tip"><div class="tip-icon">🔎</div><h3>Ayo amati!</h3><p>Di taman sekolah, apakah kamu bisa menemukan makhluk hidup dan benda tak hidup?</p><div class="tip-art"><svg class="tip-scene" viewBox="0 0 180 90" aria-hidden="true">
+          <ellipse cx="90" cy="82" rx="86" ry="6" fill="#d8ead3"/>
+          <g class="tip-flower">
+            <path d="M50 82 L50 48" stroke="#3f9b46" stroke-width="3" stroke-linecap="round"/>
+            <path d="M50 66 q-12 -4 -14 -12 q12 0 14 8" fill="#5bb85f"/>
+            <path d="M50 60 q12 -4 14 -12 q-12 0 -14 8" fill="#5bb85f"/>
+            <g fill="#ff9ec4"><circle cx="50" cy="40" r="6"/><circle cx="42" cy="44" r="6"/><circle cx="58" cy="44" r="6"/><circle cx="45" cy="34" r="6"/><circle cx="55" cy="34" r="6"/></g>
+            <circle cx="50" cy="40" r="4" fill="#ffd75e"/>
+          </g>
+          <g class="tip-ladybug">
+            <ellipse cx="100" cy="76" rx="10" ry="7" fill="#e0503a"/>
+            <circle cx="100" cy="70" r="4" fill="#3a2a1f"/>
+            <circle cx="97" cy="76" r="1.6" fill="#3a2a1f"/>
+            <circle cx="104" cy="75" r="1.6" fill="#3a2a1f"/>
+          </g>
+          <ellipse cx="145" cy="78" rx="14" ry="9" fill="#9aa3a0"/>
+          <ellipse cx="140" cy="75" rx="7" ry="5" fill="#b6bdb9"/>
+        </svg></div></aside>
+      </div>
+      <div class="next-row"><button class="btn btn-primary" data-go="simulation">Lanjut ke Simulasi →</button></div>
+    </section>
+
+    <section class="page" id="simulation">
+      <div class="page-heading"><h1>Simulasi Ekosistem 🦋</h1><p>Amati bagaimana makhluk hidup saling membutuhkan. Pilih kondisi lingkungan di bawah ini.</p></div>
+      <div class="simulation-layout">
+        <div class="ecosystem-scene panel">
+          <svg class="eco-scene" id="ecoScene" viewBox="0 0 600 360" role="img" aria-label="Ilustrasi ekosistem" data-plants="3" data-water="2" data-mood="ok" data-weak="false">
+            <defs>
+              <linearGradient id="ecoSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#bfe9f6"/>
+                <stop offset="1" stop-color="#eaf8d8"/>
+              </linearGradient>
+              <linearGradient id="ecoPond" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#a7e2f0"/>
+                <stop offset="1" stop-color="#5fb6d6"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="600" height="252" fill="url(#ecoSky)"/>
+            <g class="eco-sun">
+              <g class="eco-sun-rays" stroke="#ffd75e" stroke-width="5" stroke-linecap="round">
+                <line x1="500" y1="8" x2="500" y2="20"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(45 500 64)"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(90 500 64)"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(135 500 64)"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(180 500 64)"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(225 500 64)"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(270 500 64)"/>
+                <line x1="500" y1="8" x2="500" y2="20" transform="rotate(315 500 64)"/>
+              </g>
+              <circle cx="500" cy="64" r="34" fill="#ffd75e"/>
+              <circle cx="500" cy="64" r="25" fill="#ffe89a"/>
+            </g>
+            <g class="eco-cloud eco-cloud--1" fill="#ffffff">
+              <ellipse cx="120" cy="64" rx="44" ry="20"/>
+              <circle cx="95" cy="58" r="20"/>
+              <circle cx="142" cy="56" r="24"/>
+            </g>
+            <g class="eco-cloud eco-cloud--2" fill="#ffffff" opacity=".85">
+              <ellipse cx="330" cy="96" rx="36" ry="16"/>
+              <circle cx="314" cy="92" r="16"/>
+              <circle cx="350" cy="90" r="19"/>
+            </g>
+            <path class="eco-hill eco-hill--back" d="M0 250 Q150 170 300 235 T600 205 L600 270 L0 270 Z" fill="#a9d98a"/>
+            <path class="eco-hill eco-hill--front" d="M0 268 Q140 215 280 258 T600 238 L600 310 L0 310 Z" fill="#79c06a"/>
+            <rect class="eco-ground" x="0" y="270" width="600" height="90" fill="#7cc06a"/>
+            <g class="eco-pond">
+              <ellipse cx="470" cy="312" rx="96" ry="26" fill="#79cbe2"/>
+              <ellipse cx="470" cy="306" rx="96" ry="24" fill="url(#ecoPond)"/>
+              <path class="eco-ripple" d="M410 306 Q440 298 470 306 T530 306" fill="none" stroke="#d8f6ff" stroke-width="3" opacity=".7"/>
+              <path class="eco-ripple eco-ripple--2" d="M430 316 Q455 309 480 316 T525 316" fill="none" stroke="#d8f6ff" stroke-width="2.5" opacity=".55"/>
+            </g>
+            <g class="eco-tree eco-tree--1">
+              <rect x="84" y="228" width="12" height="64" rx="4" fill="#8a5a3c"/>
+              <g class="eco-leaf" fill="#3f9b46">
+                <circle cx="90" cy="210" r="38"/>
+                <circle cx="66" cy="230" r="26"/>
+                <circle cx="114" cy="230" r="26"/>
+                <circle cx="90" cy="232" r="24" fill="#4aa851"/>
+              </g>
+            </g>
+            <g class="eco-tree eco-tree--2">
+              <rect x="199" y="234" width="11" height="54" rx="4" fill="#8a5a3c"/>
+              <g class="eco-leaf" fill="#43a44a">
+                <circle cx="205" cy="218" r="33"/>
+                <circle cx="184" cy="234" r="22"/>
+                <circle cx="226" cy="234" r="22"/>
+                <circle cx="205" cy="236" r="20" fill="#4fb356"/>
+              </g>
+            </g>
+            <g class="eco-tree eco-tree--3">
+              <rect x="311" y="238" width="11" height="52" rx="4" fill="#8a5a3c"/>
+              <g class="eco-leaf" fill="#3f9b46">
+                <circle cx="317" cy="222" r="30"/>
+                <circle cx="298" cy="237" r="20"/>
+                <circle cx="336" cy="237" r="20"/>
+                <circle cx="317" cy="239" r="18" fill="#4aa851"/>
+              </g>
+            </g>
+            <g class="eco-grass eco-grass--1" stroke="#3f9b46" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M52 330 q-5 -18 -9 -26"/>
+              <path d="M62 330 q3 -20 7 -28"/>
+              <path d="M72 332 q-2 -16 -5 -22"/>
+            </g>
+            <g class="eco-grass eco-grass--2" stroke="#3f9b46" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M160 326 q-5 -18 -9 -26"/>
+              <path d="M170 326 q3 -20 7 -28"/>
+              <path d="M180 328 q-2 -16 -5 -22"/>
+            </g>
+            <g class="eco-grass eco-grass--3" stroke="#3f9b46" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M258 330 q-5 -18 -9 -26"/>
+              <path d="M268 330 q3 -20 7 -28"/>
+              <path d="M278 332 q-2 -16 -5 -22"/>
+              <path d="M360 328 q-5 -18 -9 -26"/>
+              <path d="M370 328 q3 -20 7 -28"/>
+            </g>
+            <g class="eco-rabbit eco-animal">
+              <ellipse cx="360" cy="316" rx="22" ry="16" fill="#f4f4ee"/>
+              <circle cx="342" cy="298" r="12" fill="#f4f4ee"/>
+              <ellipse cx="335" cy="284" rx="4" ry="12" fill="#f4f4ee"/>
+              <ellipse cx="345" cy="283" rx="4" ry="12" fill="#f4f4ee"/>
+              <circle cx="339" cy="297" r="2.2" fill="#4b3a2f"/>
+              <circle cx="379" cy="312" r="6" fill="#ffffff"/>
+            </g>
+            <g class="eco-fox eco-animal">
+              <ellipse cx="405" cy="322" rx="26" ry="13" fill="#ef8f4f"/>
+              <circle cx="381" cy="310" r="12" fill="#ef8f4f"/>
+              <path d="M383 302 l-4 -13 l11 6 z" fill="#ef8f4f"/>
+              <path d="M430 322 q20 -4 16 -22 q-10 9 -20 9 z" fill="#ffd9bd"/>
+              <circle cx="377" cy="309" r="2.2" fill="#3a2a1f"/>
+              <rect x="394" y="330" width="5" height="9" rx="2" fill="#c9723a"/>
+              <rect x="414" y="330" width="5" height="9" rx="2" fill="#c9723a"/>
+            </g>
+            <g class="eco-butterfly eco-animal">
+              <ellipse class="bwing bwing--l" cx="256" cy="176" rx="10" ry="13" fill="#ff9ec4"/>
+              <ellipse class="bwing bwing--r" cx="276" cy="176" rx="10" ry="13" fill="#ff9ec4"/>
+              <rect x="264" y="165" width="3" height="24" rx="1.5" fill="#5a4030"/>
+            </g>
+          </svg>
+          <div class="scene-caption" id="sceneCaption">Ekosistem seimbang: tumbuhan, hewan, air, dan cahaya matahari tersedia.</div>
+        </div>
+        <div class="panel controls-panel">
+          <h2>Ubah kondisi lingkungan</h2>
+          <label for="plantRange">Jumlah tumbuhan <strong id="plantValue">Banyak</strong></label>
+          <input id="plantRange" type="range" min="1" max="3" value="3">
+          <div class="range-labels"><span>Sedikit</span><span>Banyak</span></div>
+          <label for="waterRange">Ketersediaan air <strong id="waterValue">Cukup</strong></label>
+          <input id="waterRange" type="range" min="1" max="3" value="2">
+          <div class="range-labels"><span>Kurang</span><span>Melimpah</span></div>
+          <button class="btn btn-primary full" id="observeBtn">Amati perubahan</button>
+          <div class="result-box" id="simulationResult" aria-live="polite">Atur kondisi, lalu tekan “Amati perubahan”.</div>
+        </div>
+      </div>
+      <div class="learning-note">📘 <b>Kesimpulan:</b> Makhluk hidup membutuhkan lingkungan yang mendukung. Jika salah satu bagian terganggu, bagian lain juga dapat terkena dampaknya.</div>
+    </section>
+
+    <section class="page" id="mission">
+      <div class="page-heading"><h1>Misi Lingkungan ♻️</h1><p>Bantu Bumi dengan memilih kebiasaan yang baik untuk lingkungan.</p></div>
+      <div class="mission-card panel" id="missionCard">
+        <div class="mission-picture">
+          <svg class="mission-scene" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Taman dengan pohon, kolam, dan tempat sampah">
+            <rect width="300" height="300" fill="#dff3f4"/>
+            <g class="eco-cloud" transform="translate(66 54)">
+              <ellipse cx="0" cy="0" rx="22" ry="14" fill="#fff"/>
+              <ellipse cx="20" cy="4" rx="25" ry="15" fill="#fff"/>
+              <ellipse cx="-20" cy="5" rx="19" ry="12" fill="#fff"/>
+            </g>
+            <g class="eco-cloud eco-cloud--2" transform="translate(160 42) scale(.8)">
+              <ellipse cx="0" cy="0" rx="22" ry="14" fill="#fff"/>
+              <ellipse cx="20" cy="4" rx="25" ry="15" fill="#fff"/>
+              <ellipse cx="-20" cy="5" rx="19" ry="12" fill="#fff"/>
+            </g>
+            <g transform="translate(243 58)">
+              <g class="eco-sun-rays" stroke="#ffcf3f" stroke-width="5" stroke-linecap="round">
+                <line x1="26" y1="0" x2="38" y2="0"/>
+                <line x1="-26" y1="0" x2="-38" y2="0"/>
+                <line x1="0" y1="26" x2="0" y2="38"/>
+                <line x1="0" y1="-26" x2="0" y2="-38"/>
+                <line x1="18.4" y1="-18.4" x2="26.9" y2="-26.9"/>
+                <line x1="-18.4" y1="-18.4" x2="-26.9" y2="-26.9"/>
+                <line x1="18.4" y1="18.4" x2="26.9" y2="26.9"/>
+                <line x1="-18.4" y1="18.4" x2="-26.9" y2="26.9"/>
+              </g>
+              <circle r="22" fill="#ffd23f"/>
+              <circle r="22" fill="#ffe07a" opacity=".35"/>
+            </g>
+            <path d="M0,235 C60,175 120,205 170,195 C230,183 270,215 300,205 L300,300 L0,300 Z" fill="#b7e29a"/>
+            <path d="M0,252 C70,222 140,252 210,237 C260,227 285,242 300,238 L300,300 L0,300 Z" fill="#9ed37f"/>
+            <ellipse cx="58" cy="262" rx="36" ry="12" fill="#7fc9d6"/>
+            <ellipse class="eco-ripple" cx="58" cy="262" rx="20" ry="6" fill="none" stroke="#e8fbff" stroke-width="2" opacity=".8"/>
+            <g class="eco-tree">
+              <path d="M104 232 L104 150 L114 150 L114 232 Z" fill="#8a5a33"/>
+              <circle cx="109" cy="140" r="27" fill="#2f9e4f"/>
+              <circle cx="88" cy="156" r="20" fill="#37b35c"/>
+              <circle cx="130" cy="153" r="21" fill="#37b35c"/>
+              <circle cx="109" cy="118" r="22" fill="#43c46b"/>
+              <circle cx="94" cy="132" r="4" fill="#ff7a6b"/>
+              <circle cx="120" cy="146" r="3.5" fill="#ffd23f"/>
+            </g>
+            <g class="eco-grass" transform="translate(44 234)" stroke="#4fae54" stroke-width="3" stroke-linecap="round">
+              <line x1="0" y1="0" x2="-4" y2="-12"/>
+              <line x1="4" y1="0" x2="4" y2="-16"/>
+              <line x1="8" y1="0" x2="12" y2="-12"/>
+            </g>
+            <g class="eco-grass eco-grass--2" transform="translate(160 240)" stroke="#4fae54" stroke-width="3" stroke-linecap="round">
+              <line x1="0" y1="0" x2="-4" y2="-11"/>
+              <line x1="4" y1="0" x2="4" y2="-15"/>
+              <line x1="8" y1="0" x2="12" y2="-11"/>
+            </g>
+            <g class="eco-grass eco-grass--3" transform="translate(252 236)" stroke="#4fae54" stroke-width="3" stroke-linecap="round">
+              <line x1="0" y1="0" x2="-4" y2="-12"/>
+              <line x1="4" y1="0" x2="4" y2="-16"/>
+              <line x1="8" y1="0" x2="12" y2="-12"/>
+            </g>
+            <g>
+              <path d="M204 180 L236 180 L232 232 L208 232 Z" fill="#3aa657"/>
+              <rect x="200" y="172" width="40" height="10" rx="5" fill="#2f8f49"/>
+              <rect x="216" y="164" width="8" height="8" rx="4" fill="#2f8f49"/>
+              <line x1="214" y1="188" x2="213" y2="222" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+              <line x1="220" y1="188" x2="220" y2="224" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+              <line x1="226" y1="188" x2="227" y2="222" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+            </g>
+            <g class="eco-butterfly" transform="translate(172 150)">
+              <ellipse class="bwing bwing--l" cx="-7" cy="-3" rx="7" ry="10" fill="#ff9ec2"/>
+              <ellipse class="bwing bwing--r" cx="7" cy="-3" rx="7" ry="10" fill="#ff9ec2"/>
+              <ellipse class="bwing bwing--l" cx="-5" cy="6" rx="5" ry="7" fill="#ffc2d8"/>
+              <ellipse class="bwing bwing--r" cx="5" cy="6" rx="5" ry="7" fill="#ffc2d8"/>
+              <rect x="-1.5" y="-6" width="3" height="15" rx="1.5" fill="#7a4b2a"/>
+            </g>
+            <circle cx="150" cy="244" r="3" fill="#fff"/>
+            <circle cx="150" cy="244" r="1.3" fill="#ffd23f"/>
+            <circle cx="168" cy="249" r="3" fill="#fff"/>
+            <circle cx="168" cy="249" r="1.3" fill="#ffd23f"/>
+          </svg>
+        </div>
+        <div class="mission-content"><span class="mission-count" id="missionCount">MISI 1 DARI 5</span><h2 id="missionQuestion">Kamu melihat sampah plastik di taman. Apa yang sebaiknya kamu lakukan?</h2>
+          <div class="answer-list" id="missionAnswers">
+            <button class="answer-option" data-correct="false">Membiarkannya berserakan</button>
+            <button class="answer-option" data-correct="true">Membuangnya ke tempat sampah</button>
+            <button class="answer-option" data-correct="false">Membuangnya ke sungai</button>
+          </div>
+          <div class="feedback" id="missionFeedback" aria-live="polite">Pilih jawaban yang menurutmu paling tepat.</div>
+          <button class="btn btn-primary hidden" id="nextMission">Misi berikutnya →</button>
+        </div>
+      </div>
+      <div class="mission-done panel hidden" id="missionDone">
+        <div class="mission-done-medal">🏅</div>
+        <h2>Selesai! Kamu Penjaga Bumi!</h2>
+        <p class="mission-summary" id="missionSummary"></p>
+        <div class="mission-done-actions">
+          <button class="btn btn-primary" data-go="disaster">Lanjut ke Bencana →</button>
+          <button class="btn btn-secondary" id="restartMission">Ulangi Misi ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="disaster">
+      <div class="page-heading"><h1>Kenali Bencana Alam 🌧️</h1><p>Beberapa bencana dapat menjadi lebih parah ketika lingkungan tidak terjaga.</p></div>
+      <div class="disaster-grid">
+        <article class="disaster-card panel"><div class="disaster-art"><svg class="disaster-scene disaster-scene--flood" viewBox="0 0 400 200" role="img" aria-label="Ilustrasi banjir">
+          <rect width="400" height="200" fill="#cfe9f2"/>
+          <g fill="#eef2f4">
+            <ellipse cx="90" cy="40" rx="46" ry="20"/><circle cx="66" cy="36" r="17"/><circle cx="112" cy="33" r="21"/>
+            <ellipse cx="300" cy="52" rx="40" ry="17"/><circle cx="281" cy="48" r="15"/><circle cx="318" cy="46" r="18"/>
+          </g>
+          <g class="rain" stroke="#8fb8d6" stroke-width="3" stroke-linecap="round">
+            <line class="rain-drop" x1="60" y1="50" x2="54" y2="72"/>
+            <line class="rain-drop" x1="110" y1="40" x2="104" y2="62" style="animation-delay:-.3s"/>
+            <line class="rain-drop" x1="160" y1="55" x2="154" y2="77" style="animation-delay:-.6s"/>
+            <line class="rain-drop" x1="230" y1="45" x2="224" y2="67" style="animation-delay:-.2s"/>
+            <line class="rain-drop" x1="290" y1="60" x2="284" y2="82" style="animation-delay:-.5s"/>
+            <line class="rain-drop" x1="350" y1="48" x2="344" y2="70" style="animation-delay:-.8s"/>
+            <line class="rain-drop" x1="80" y1="80" x2="74" y2="102" style="animation-delay:-.4s"/>
+            <line class="rain-drop" x1="250" y1="78" x2="244" y2="100" style="animation-delay:-.7s"/>
+          </g>
+          <rect y="150" width="400" height="50" fill="#7fae6a"/>
+          <g>
+            <rect x="158" y="104" width="84" height="58" fill="#f2d18a"/>
+            <path d="M146 104 L200 66 L254 104 Z" fill="#c96b52"/>
+            <rect x="186" y="128" width="20" height="34" fill="#8a5a3c"/>
+            <rect x="218" y="118" width="16" height="16" fill="#bfe3ef"/>
+          </g>
+          <path class="flood-water" d="M0 158 Q40 148 80 158 T160 158 T240 158 T320 158 T400 158 L400 200 L0 200 Z" fill="#5fb6d6"/>
+          <path class="flood-wave" d="M0 164 Q40 154 80 164 T160 164 T240 164 T320 164 T400 164" fill="none" stroke="#9fe0ef" stroke-width="4"/>
+        </svg></div><div class="disaster-copy"><h2>🌊 Banjir</h2><p>Banjir terjadi ketika air menggenangi daratan. Hujan deras, saluran tersumbat sampah, dan berkurangnya daerah resapan dapat meningkatkan risiko banjir.</p><div class="good-habit">🌱 <b>Yang bisa kita lakukan:</b> tidak membuang sampah sembarangan dan menjaga daerah resapan air.</div></div></article>
+        <article class="disaster-card panel"><div class="disaster-art"><svg class="disaster-scene disaster-scene--slide" viewBox="0 0 400 200" role="img" aria-label="Ilustrasi tanah longsor">
+          <rect width="400" height="200" fill="#f3e6cd"/>
+          <g fill="#eef2f4">
+            <ellipse cx="85" cy="40" rx="46" ry="19"/><circle cx="61" cy="36" r="16"/><circle cx="107" cy="33" r="20"/>
+            <ellipse cx="300" cy="48" rx="36" ry="16"/><circle cx="284" cy="44" r="14"/><circle cx="316" cy="42" r="17"/>
+          </g>
+          <g class="rain" stroke="#8fb8d6" stroke-width="3" stroke-linecap="round">
+            <line class="rain-drop" x1="70" y1="52" x2="64" y2="74"/>
+            <line class="rain-drop" x1="130" y1="44" x2="124" y2="66" style="animation-delay:-.3s"/>
+            <line class="rain-drop" x1="200" y1="56" x2="194" y2="78" style="animation-delay:-.6s"/>
+            <line class="rain-drop" x1="270" y1="44" x2="264" y2="66" style="animation-delay:-.2s"/>
+            <line class="rain-drop" x1="330" y1="60" x2="324" y2="82" style="animation-delay:-.5s"/>
+            <line class="rain-drop" x1="150" y1="84" x2="144" y2="106" style="animation-delay:-.7s"/>
+            <line class="rain-drop" x1="300" y1="80" x2="294" y2="102" style="animation-delay:-.4s"/>
+          </g>
+          <path d="M400 30 L400 200 L40 200 Z" fill="#a98a55"/>
+          <path d="M400 30 L400 110 Q300 140 200 185 L150 200 L40 200 Z" fill="#8f7444"/>
+          <g transform="translate(330 92)"><g class="slide-tree">
+            <rect x="-4" y="0" width="8" height="34" rx="3" fill="#7a4e2f"/>
+            <circle cx="0" cy="-6" r="18" fill="#3f9b46"/>
+            <circle cx="-14" cy="4" r="12" fill="#4aa851"/>
+            <circle cx="14" cy="4" r="12" fill="#4aa851"/>
+          </g></g>
+          <g transform="translate(292 120)"><g class="slide-tree">
+            <rect x="-3.5" y="0" width="7" height="28" rx="3" fill="#7a4e2f"/>
+            <circle cx="0" cy="-5" r="15" fill="#43a44a"/>
+            <circle cx="-11" cy="4" r="10" fill="#4fb356"/>
+            <circle cx="11" cy="4" r="10" fill="#4fb356"/>
+          </g></g>
+          <g class="slide-debris" fill="#6f5a34">
+            <circle class="rock" cx="300" cy="120" r="6"/>
+            <circle class="rock" cx="280" cy="140" r="8" style="animation-delay:-1.2s"/>
+            <circle class="rock" cx="260" cy="155" r="5" style="animation-delay:-2.1s"/>
+            <circle class="rock" cx="230" cy="170" r="7" style="animation-delay:-.6s"/>
+            <circle class="rock" cx="205" cy="182" r="5" style="animation-delay:-1.7s"/>
+          </g>
+        </svg></div><div class="disaster-copy"><h2>⛰️ Tanah Longsor</h2><p>Tanah longsor adalah pergerakan tanah atau batuan menuruni lereng. Hujan deras dan lereng yang tidak memiliki cukup vegetasi dapat meningkatkan risikonya.</p><div class="good-habit">🌳 <b>Yang bisa kita lakukan:</b> menjaga tanaman di lereng dan mengikuti arahan petugas saat ada peringatan.</div></div></article>
+      </div>
+      <div class="learning-note">⚠️ Saat terjadi bencana, utamakan keselamatan dan ikuti petunjuk guru, orang tua, serta petugas berwenang.</div>
+    </section>
+
+    <section class="page" id="quiz">
+      <div class="page-heading"><h1>Kuis Penjaga Bumi 🏅</h1><p>Jawab lima pertanyaan berikut. Semangat!</p></div>
+      <div class="quiz-panel panel" id="quizPanel">
+        <div class="quiz-top"><span id="questionNumber">PERTANYAAN 1 / 5</span><span class="quiz-score">⭐ <b id="quizPoints">0</b></span></div>
+        <div class="quiz-progress"><span id="quizProgress"></span></div>
+        <h2 id="quizQuestion">Apa yang dimaksud dengan komponen biotik?</h2>
+        <div class="answer-list" id="quizAnswers"></div>
+        <div class="feedback" id="quizFeedback">Pilih satu jawaban.</div>
+        <button class="btn btn-primary hidden" id="nextQuestion">Pertanyaan berikutnya →</button>
+      </div>
+      <div class="quiz-result panel hidden" id="quizResult"><div class="result-medal">🏆</div><h2>Petualangan selesai!</h2><p id="finalMessage"></p><div class="final-score" id="finalScore">0 / 5</div><button class="btn btn-primary" id="restartQuiz">Ulangi Kuis</button><button class="btn btn-secondary" data-go="home">Kembali ke Beranda</button></div>
+    </section>
+  </main>
+
+  <footer><span>🌱 ECO LEARNING</span><span>Belajar menjaga bumi dimulai dari hal kecil.</span></footer>
+  <!-- ===== BADGE DEMO (hapus saat sudah deal) ===== -->
+  <div class="demo-badge" aria-hidden="true">
+    <span class="demo-badge__dot"></span>
+    <b>DEMO</b>
+    <span class="demo-badge__note">Versi Pratinjau</span>
+  </div>
+  <!-- ===== /BADGE DEMO ===== -->
+  <div class="toast" id="toast" role="status"></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js?v=7"></script>
+</body>
+</html>
